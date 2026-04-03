@@ -1,0 +1,11 @@
+Sample Test Document
+This is a test file for upload automation.
+Created for Task 2: Form with Upload Flow testing.
+
+Test Content:
+- This document can be used to verify file upload functionality
+- It contains plain text content
+- Suitable for automation testing scenarios
+- Document upload status can be verified in the form
+
+End of Document
